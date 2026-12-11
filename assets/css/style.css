@@ -751,3 +751,18 @@ section {
     padding: 20px 15px;
   }
 }
+
+/* About: fixed label column so labels and values never collide */
+.about .content ul li {
+  align-items: flex-start;
+}
+.about .content ul li i {
+  margin-top: 4px;
+}
+.about .content ul strong {
+  flex: 0 0 115px;
+  min-width: 0;
+}
+.about .content ul span {
+  flex: 1;
+}
