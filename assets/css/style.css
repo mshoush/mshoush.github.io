@@ -766,3 +766,9 @@ section {
 .about .content ul span {
   flex: 1;
 }
+
+/* Statement pages: inline bold lead-ins inside list text */
+.inner-page.about .content ul strong {
+  margin-right: 4px;
+  min-width: 0;
+}
